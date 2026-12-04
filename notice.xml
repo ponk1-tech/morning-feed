@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Daily Digest｜お知らせ</title>
+  <id>urn:personal-news:feed:notice</id>
+  <updated>2026-12-05T06:05:42+09:00</updated>
+  <entry>
+    <id>urn:personal-news:company-2026-12-05:41d97331</id>
+    <title>【お知らせ】企業ウォッチ：新着5件</title>
+    <link href="http://mac-mini:8765/company.html"/>
+    <updated>2026-12-05T06:05:42+09:00</updated>
+    <content type="html">&lt;p&gt;自宅のページで読めます（Tailscale が必要）。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://mac-mini:8765/company.html&quot;&gt;企業ウォッチを開く&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>
