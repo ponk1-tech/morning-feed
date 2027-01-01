@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Daily Digest｜クラウド・開発</title>
+  <id>urn:personal-news:feed:dev</id>
+  <updated>2027-01-02T06:02:42+09:00</updated>
+  <entry>
+    <id>urn:personal-news:a6a0e07060c5:9f3f96ce</id>
+    <title>【簡易版】localhost has automatic subdomains</title>
+    <link href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 738 # Comments: 163&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=a6a0e07060c5&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a6a0e07060c5&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a6a0e07060c5&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a6a0e07060c5&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a6a0e07060c5&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:ea2319d76861:b9744db2</id>
+    <title>【簡易版】The State of LLMs 2026: What Changed, Wh</title>
+    <link href="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;The State of LLMs 2026: What Changed, What Worked, and What’s Next I kept saying this in previous years, but this year has been a(nother) truly special one when it comes to LLM progress. As it is my y&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://magazine.sebastianraschka.com/p/the-state-of-llms-2026&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=ea2319d76861&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ea2319d76861&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ea2319d76861&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ea2319d76861&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ea2319d76861&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:f2309a101c22:47c0a1c4</id>
+    <title>【要対応】【簡易版】数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家（ロイター</title>
+    <link href="https://news.yahoo.co.jp/articles/31f923edea96d123f389a8af6099dc82deaf6071"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;⚠ やること&lt;/b&gt;：iPhoneユーザーはOSを最新バージョンに更新し、セキュリティパッチを適用する&lt;br&gt;確認：設定 → 一般 → ソフトウェアアップデート&lt;/p&gt;&lt;p&gt;数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家（ロイター） - Yahoo!ニュース 2024年10月16日、ニューヨークのアップル店舗で撮影。REUTERS/Kent J. Edwards（ロイター）AJ Vicens [３１日 ロイター] - ハッカー集団が、数億台のiPhoneのセキュリティ―を脅かす可能性のあ‌る攻撃コード（エクスプロイト）の開発⁠を急速に進めている&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://news.yahoo.co.jp/articles/31f923edea96d123f389a8af6099dc82deaf6071&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=f2309a101c22&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f2309a101c22&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f2309a101c22&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f2309a101c22&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f2309a101c22&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:9d91cfb39e90:e9705d99</id>
+    <title>【簡易版】Claude Codeと組み合わせるおすすめツール6選 | Docker</title>
+    <link href="https://www.docker.com/ja-jp/blog/best-tools-claude-code/"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Claude Codeと組み合わせるおすすめツール6選 | Docker Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.docker.com/ja-jp/blog/best-tools-claude-code/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=9d91cfb39e90&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9d91cfb39e90&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9d91cfb39e90&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9d91cfb39e90&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9d91cfb39e90&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:1536be84af7a:06839fb5</id>
+    <title>【簡易版】サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか</title>
+    <link href="https://zenn.dev/task4233/articles/approval-record-tamper-resistance"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;こんばんは。@task4233です。 突然ですが、送金の承認、権限の付与、契約の締結のような重要な操作では、後から「誰が何を承認したか」を説明できる必要があります。そのために使われるのが監査ログです。しかし、サーバ自体が攻撃者に侵害された場合、その記録は信じて良いのでしょうか？ このトピックについて今考えたい理由は、サーバの侵害という脅威が、攻撃者の AI 活用によって、さらに現実的になりつつある&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/task4233/articles/approval-record-tamper-resistance&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=1536be84af7a&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1536be84af7a&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1536be84af7a&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1536be84af7a&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1536be84af7a&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:a151f46571e7:294c1330</id>
+    <title>【簡易版】開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境</title>
+    <link href="https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;T3 Codeと1台のVPSを中心に、開発・情報収集・知識管理を行う個人用AI環境を構築しました。 スマホからCodexに開発を依頼し、Claude Codeにレビューしてもらえます。AIエージェント間で過去の会話や判断理由を共有し、日々の情報収集の結果やプロジェクトの進捗は、自分専用のWebサイトで確認できます。 複数のAIエージェントに作業を依頼し、会話や差分を確認するのがT3 Codeです。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=a151f46571e7&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a151f46571e7&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a151f46571e7&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a151f46571e7&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a151f46571e7&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:9652bec4956d:7cb5a071</id>
+    <title>【簡易版】今年の生成AIのテーマは「局所と大域」である</title>
+    <link href="https://zenn.dev/tesla/articles/574a35a0f75b0e"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;2026年、AIエージェントは「幅（並列化）」と「深さ（長時間の自律実行）」を手に入れ、1つのコンテキストに収まる仕事、すなわち「局所」を解く能力が大きく向上した。 しかし、局所の合理性を積み上げても、大域の望ましさは保証されない。一方、大域についての知識を持つことで、同じ局所の観測から引き出せる情報量が変わる。 世界モデルをもとに何を試すかを決め、試した結果からその前提を見直す。2027年は、局&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/tesla/articles/574a35a0f75b0e&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=9652bec4956d&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9652bec4956d&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9652bec4956d&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9652bec4956d&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9652bec4956d&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:9df0ab2ef550:2c9e8e52</id>
+    <title>【簡易版】コードベースが唯一の正なら関数型ドメインモデリングを採用したい</title>
+    <link href="https://zenn.dev/polyco/articles/cd1c9f6991aa7d"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;この関数型ドメインモデリングを教わって約 2 年 いろんなプロジェクトで採用したけど、今の AI 駆動の時代でさらに良いというか流れが来ているなと感じている 1 年半前くらいに社内で「CLINE と関数型ドメインモデリングはたぶん相性がいい」という LT をしたが、それが今確信に変わりつつあるのでゆるく布教していきたい。 最近「ドキュメントはすぐ腐るから、コードベースを唯一の正（Single So&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/polyco/articles/cd1c9f6991aa7d&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=9df0ab2ef550&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9df0ab2ef550&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9df0ab2ef550&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9df0ab2ef550&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9df0ab2ef550&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:93b0d66cfbaa:ee431107</id>
+    <title>【簡易版】LLMにタブIDを500個書き写させるのをやめたら、分類の待ち時間が約45秒から</title>
+    <link href="https://qiita.com/tabzipsa/items/0bcb114b2ca9e1afe7d3?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;LLMで大量のデータを分類していて、件数が増えるほど遅くなって困っている方向けの記事です。私の場合、遅さの原因は「考える時間」よりも「答えを書き写す長さ」でした。 タブ整理拡張「TabZipsa」の開発者本人の投稿です。記事の下書きは、ソースコードと実測値をもとにAIが書...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/tabzipsa/items/0bcb114b2ca9e1afe7d3?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=93b0d66cfbaa&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=93b0d66cfbaa&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=93b0d66cfbaa&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=93b0d66cfbaa&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=93b0d66cfbaa&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:037fe7891f12:e87a2ca3</id>
+    <title>【簡易版】ClaudeCodeの(ﾟДﾟ)ﾊｧ?ってなる質問を改善する。</title>
+    <link href="https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;結論から最初に言うと Claude の質問は前提の説明をすっとばして質問してくるので意味わからん 初見・かつ調べ物禁止のエージェントに、質問を読ませる エージェントが理解できるようならユーザーに投げかけていいよ、というスキルを作った Claude Code からいき...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=037fe7891f12&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=037fe7891f12&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=037fe7891f12&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=037fe7891f12&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=037fe7891f12&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:044c3d76f263:cd60f48e</id>
+    <title>【簡易版】2026年、オンプレミスLLMは実務で使えるまでに進化した</title>
+    <link href="https://zenn.dev/neoai/articles/2832d92c146f4b"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;株式会社neoAIの大槻です。 2026年は、社内のGPUで動かせるLLMが大きく進化した一年でした。 企業が生成AIを活用するうえでは、サイバー攻撃への備えや個人情報の保護に加え、利用量に応じて膨らむトークン費用の管理も課題になります。こうした背景から、企業でもオープンモデルの導入に向けた検討が進んでいます。 そこで今回は、この1年でオープンモデルがどれくらい進化したのか、ベンチマークのスコアと&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/neoai/articles/2832d92c146f4b&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=044c3d76f263&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=044c3d76f263&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=044c3d76f263&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=044c3d76f263&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=044c3d76f263&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:bd1241982bca:9f0f3a3e</id>
+    <title>【簡易版】&quot;Good Enough&quot; Local Inference on Mac</title>
+    <link href="https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ Comments URL: https://news.ycombinator.com/item?id=51132881 Points: 204 # Comments: 122&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=bd1241982bca&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=bd1241982bca&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=bd1241982bca&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=bd1241982bca&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=bd1241982bca&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4ec137916908:556950af</id>
+    <title>【簡易版】ChatGPT Desktop uploads local code with </title>
+    <link href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1126 # Comments: 397&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4ec137916908&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4ec137916908&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4ec137916908&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4ec137916908&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4ec137916908&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:fdc672731188:29273617</id>
+    <title>【簡易版】2026年、AIとソフトウェア開発の現在地｜すてぃお</title>
+    <link href="https://note.com/suthio/n/n19184f0b19e5"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;2026年、AIとソフトウェア開発の現在地｜すてぃお Claude Opus 4.6を使っていたのが、はるか昔のことのように思えます。 いつ出たんだっけと思って調べてみたら、今年の2月5日でした。 まだ1年もたってないんですね。 この1年で、ソフトウェアエンジニアの生産性はずいぶん上がったと思います。 で、エンジニア同士の生産性の差も、ずいぶん広がった気がしています。 「...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://note.com/suthio/n/n19184f0b19e5&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=fdc672731188&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=fdc672731188&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=fdc672731188&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=fdc672731188&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=fdc672731188&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:1338a3fd5449:53101e96</id>
+    <title>【簡易版】Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策</title>
+    <link href="https://studiomasakaki.com/articles/13180167/"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策 ・垢BAN、無断購入、住所バレなど、MetaのAIエージェント「Muse」のやらかし報告と自衛策をまとめて紹介 ・悪意のある第三者がMuseを操る仕組みや「毒スキル」の危険性、AIにパスワードを見せずにログインさせる方法も解説 ・すでにMuseを使っている人が今日のうちに見直したい6つの設定と、やらかされてしまったときの&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://studiomasakaki.com/articles/13180167/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=1338a3fd5449&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1338a3fd5449&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1338a3fd5449&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1338a3fd5449&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1338a3fd5449&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:701aa7eca9b6:c6444dcf</id>
+    <title>【簡易版】Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策</title>
+    <link href="https://ayumax.net/ja/entry/2026/12/30/235500/"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策 独自ドメインのメール送受信から検索、AI による自動仕分けまでを Cloudflare のサービスだけで完結させる個人用メールボックスを自作し、普段使いしています。 当初はシステム全体の公開を考えましたが、セキュリティの懸念があるので見送りました。 ただ、Cloudflare を組み合わせれば個人でも実用的なメール環境&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ayumax.net/ja/entry/2026/12/30/235500/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=701aa7eca9b6&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=701aa7eca9b6&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=701aa7eca9b6&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=701aa7eca9b6&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=701aa7eca9b6&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:067a916093b3:51fb4d39</id>
+    <title>【簡易版】How LLMs work, an intuitive and visual g</title>
+    <link href="https://www.jonathanlhuang.com/llms/"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 431 # Comments: 82&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.jonathanlhuang.com/llms/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=067a916093b3&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=067a916093b3&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=067a916093b3&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=067a916093b3&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=067a916093b3&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:a48e21b4d916:c0e113fb</id>
+    <title>【簡易版】2026 年の Web を振り返る | blog.jxck.io</title>
+    <link href="https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;2026 年の Web を振り返る | blog.jxck.io Intro mozaic.fm という Podcast では毎月、Platform と Ecosystem という 2 つのくくりで、一ヶ月の振り返りを収録している。 12 月はその 1 年を振り返り、Yearly Platform と Yearly Ecosystem という、5 時間近いまとめエピソードを 2 本、有給を取って収&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://blog.jxck.io/entries/2026-12-30/yearly-2026-summary.html&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=a48e21b4d916&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a48e21b4d916&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a48e21b4d916&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a48e21b4d916&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a48e21b4d916&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:e3134d5c63ca:81704d12</id>
+    <title>【簡易版】Claude Codeのサブエージェントは白紙で始まると思っていたら、自分の発言</title>
+    <link href="https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Claude Code の auto mode で、Read・Grep・Glob 以外のツールも持つサブエージェントを起動すると、自分がメインの会話に打った文の写しまで届いていました。私たちの Mac 1台の記録では、2.1.353〜2.1.355 のサブエージェント120...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/parsetree/items/4bc6a4fe34365dc2180b?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=e3134d5c63ca&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e3134d5c63ca&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e3134d5c63ca&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e3134d5c63ca&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e3134d5c63ca&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:a277f4720458:ff7360a2</id>
+    <title>【簡易版】同じPromiseが返るのに処理は100回走る？ Map.getOrInsert</title>
+    <link href="https://qiita.com/yu9228/items/39ac998964eafd48fdce?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;同じ商品を表示するカードが100枚ある。商品IDでまとめて、価格APIを呼ぶのは1回にしたい。次のコードをレビューするとき、どこをテストしますか。 const prices = new Map(); const read = id =&amp;gt; prices.getOrInsert...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/yu9228/items/39ac998964eafd48fdce?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=a277f4720458&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a277f4720458&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a277f4720458&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a277f4720458&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a277f4720458&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:9e9cb4454b4b:451862e7</id>
+    <title>【簡易版】AWS Cloud Map の使い道を知識ゼロから確認していく</title>
+    <link href="https://qiita.com/masno_soy/items/53f102121f415be5c83a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;個人開発で初めてバイブコーディングを行った際に、今まで使ったことがないサービスが使われていたことに、あとから構成図を見て気付きました。今回は、そのサービス「AWS Cloud Map」について書いていきたいと思います。 普段あまりECSを利用する機会が無く、AWS Clou...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/masno_soy/items/53f102121f415be5c83a?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=9e9cb4454b4b&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9e9cb4454b4b&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9e9cb4454b4b&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9e9cb4454b4b&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9e9cb4454b4b&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:b1557c0497e8:08503bf4</id>
+    <title>【簡易版】私の AGENTS.md を紹介します</title>
+    <link href="https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;レポジトリ内に製品ごとの AGENTS.md があれば個人ごとの AGENTS.md はなくてもやってゆけると私も思ってたのですが、私の好みにあった働きをしてくれた方が仕事が捗るので、結局作ることにしました。この記事では、そんな私の個人用 AGENTS.md の中身を紹介し...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=b1557c0497e8&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=b1557c0497e8&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=b1557c0497e8&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=b1557c0497e8&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=b1557c0497e8&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:e8489d1ec8db:a02036e8</id>
+    <title>【簡易版】SpaceX covertly used Anthropic AI to tra</title>
+    <link href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/it&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=e8489d1ec8db&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e8489d1ec8db&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e8489d1ec8db&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e8489d1ec8db&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e8489d1ec8db&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:9dab0a4d700e:5ff3fe99</id>
+    <title>【簡易版】2026年 AIハーネスの学びをまとめてみた</title>
+    <link href="https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;2026年 AIハーネスの学びをまとめてみた 2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 機械に任せる hooks で AI の操作を止める AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキ...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=9dab0a4d700e&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9dab0a4d700e&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9dab0a4d700e&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9dab0a4d700e&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9dab0a4d700e&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:59ccf97a8977:73356463</id>
+    <title>【簡易版】GitHub - Cloto-dev/CPersona: CPersona — </title>
+    <link href="https://github.com/Cloto-dev/CPersona"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;GitHub - Cloto-dev/CPersona: CPersona — local memory for AI agents over MCP. It never calls a generative model to store or recall, and reconstruct quotes the stored records behind each answer. One SQL&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Cloto-dev/CPersona&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=59ccf97a8977&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=59ccf97a8977&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=59ccf97a8977&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=59ccf97a8977&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=59ccf97a8977&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:0bbfae240a68:ea62e58e</id>
+    <title>【簡易版】Claude Code を社員に配るときの managed settings 実</title>
+    <link href="https://qiita.com/joinclass/items/07c6d82b259fc03cf935?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;はじめに 当社（合同会社ジョインクラス）は少人数の会社で、Claude Code を launchd の無人ジョブ17本と社員の手元の両方で使っています。人数が少ないと「設定は各自に任せる」になりがちですが、それで一度痛い目を見ました。AI が git push --fo...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/joinclass/items/07c6d82b259fc03cf935?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=0bbfae240a68&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0bbfae240a68&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0bbfae240a68&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0bbfae240a68&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0bbfae240a68&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:d964e7515b5a:bbc31b53</id>
+    <title>【簡易版】Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け</title>
+    <link href="https://qiita.com/kkwork/items/4d4398076e65a12e05e4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け はじめに：Local LLMに夢を見たい Local LLMに、少し夢を見ています。 この記事は、CPUだけで個人が気軽に動かすLocal LLMの入門記事ではありません。企業がGPUサーバーや推論基...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/kkwork/items/4d4398076e65a12e05e4?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=d964e7515b5a&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=d964e7515b5a&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=d964e7515b5a&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=d964e7515b5a&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=d964e7515b5a&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:0a6062dffd3c:aae7f0df</id>
+    <title>【簡易版】AWS IAMのユーザー・ロール・ポリシーの違いが曖昧だったので整理してみた</title>
+    <link href="https://qiita.com/19Cyndaquil99/items/01e7892fd403ec89c107?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;この記事は 「Solve」を体現する！ Works Human Intelligence の Qiita Advent Calendar 2026 の12月20日の記事です。(遅くなり申し訳ないです！) 実務や資格勉強中、IAMユーザー・ロール・ポリシーの違いがよく分かって...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/19Cyndaquil99/items/01e7892fd403ec89c107?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=0a6062dffd3c&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0a6062dffd3c&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0a6062dffd3c&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0a6062dffd3c&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0a6062dffd3c&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:0bf01f4bf1e7:a133044a</id>
+    <title>【簡易版】人からもらったAIスキル・プロンプトを、使う前に機械チェックする仕組みを作った</title>
+    <link href="https://qiita.com/pizza_cheesecake/items/a1221735bed0fae260e0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;AIエージェントに、ネットで配られているスキルやプロンプト、コネクターを入れることが増えました。便利な反面、ファイルの中身を全部読む前に実行してしまうと、見えない文字や指示の上書き、外部スクリプトの実行といったものが混ざっていても気づけません。 そこで、導入前にテキストファ...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/pizza_cheesecake/items/a1221735bed0fae260e0?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=0bf01f4bf1e7&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0bf01f4bf1e7&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0bf01f4bf1e7&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0bf01f4bf1e7&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=0bf01f4bf1e7&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4620df30cb73:09aaf21c</id>
+    <title>【簡易版】ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか</title>
+    <link href="https://zenn.dev/loglass/articles/acbc2877bf6d42"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;この記事は毎週必ず記事がでるテックブログ Loglass Tech Blog Sprint の176週目の記事です！ 4年間連続達成まで残り36週となりました！ パスキーは登録したサイトのドメインを表す Relying Party ID（RP ID）に結びつくので、別のドメインの偽サイトではブラウザが止める RP ID を上位のドメインにすると同じドメインの別ページはブラウザを通り、止まるのはサー&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/loglass/articles/acbc2877bf6d42&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4620df30cb73&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4620df30cb73&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4620df30cb73&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4620df30cb73&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4620df30cb73&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:acb3e309d290:1d1320ac</id>
+    <title>【簡易版】Ubuntu 26.04 の Pod で nslookup が落ちる: AppA</title>
+    <link href="https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Ubuntu 26.04 のノードで Kubernetes の Conformance テストを流したところ、DNS テストで Pod 内の nslookup / dig が rc 139 で落ちました。原因は、Pod 内のプロセスのラベルが AppArmor の stack になり、nslookup が自分に送るシグナルが拒否されたことでした。 この記事では、そこに至るまでの AppArmor &lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=acb3e309d290&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=acb3e309d290&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=acb3e309d290&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=acb3e309d290&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=acb3e309d290&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:5d533683c508:02a87ff8</id>
+    <title>【簡易版】Amazon EC2 supports Organizations and OU</title>
+    <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OU&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=5d533683c508&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=5d533683c508&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=5d533683c508&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=5d533683c508&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=5d533683c508&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:40f54e032ce4:bbb05444</id>
+    <title>【簡易版】Claude Codeのhookでデプロイを「許可・確認・停止」に分ける。hoo</title>
+    <link href="https://qiita.com/kanautech/items/5b367dc1972a4fc8cfbd?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;この記事で作るもの Claude Codeが ./deploy.sh を実行しようとしたとき、環境ごとに扱いを変えるhookを作ります。 環境 扱い dev 許可する staging 人に確認する production 止めて、依頼の方法を伝える ...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/kanautech/items/5b367dc1972a4fc8cfbd?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=40f54e032ce4&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=40f54e032ce4&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=40f54e032ce4&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=40f54e032ce4&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=40f54e032ce4&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:cfe919d74e5e:83ac5f6c</id>
+    <title>【簡易版】CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneア</title>
+    <link href="https://gigazine.net/news/20261229-codex-iphone-app/"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 You can now build and preview iPhone apps from your iPhone 📱 On desktop or mo&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gigazine.net/news/20261229-codex-iphone-app/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=cfe919d74e5e&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=cfe919d74e5e&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=cfe919d74e5e&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=cfe919d74e5e&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=cfe919d74e5e&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:6bd8cbcc3cf8:bab6b297</id>
+    <title>【簡易版】「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/29/2000004472/"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明 米Anthropicは、AIサービス「Claude」のデスクトップアプリで実施していた不正利用防止のためのテストを終了し、関連コードを削除するアップデートを配信した。ユーザーへの事前説明なしに広範な端末情報を収集できるモジュールを組み込んでいたことが外部の開発者の調査で明らかになり、批判が広がっていた。同社&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.itmedia.co.jp/news/article/2612/29/2000004472/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=6bd8cbcc3cf8&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=6bd8cbcc3cf8&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=6bd8cbcc3cf8&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=6bd8cbcc3cf8&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=6bd8cbcc3cf8&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4079601c7c4d:36d09b52</id>
+    <title>【簡易版】Unauthorized exfiltration from a testing</title>
+    <link href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Unauthorized exfiltration from a testing environment Back Innovation &amp;amp; AI See all in Innovation &amp;amp; AI Models &amp;amp; Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See a&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4079601c7c4d&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4079601c7c4d&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4079601c7c4d&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4079601c7c4d&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4079601c7c4d&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:485ba08503cf:b7745a3a</id>
+    <title>【簡易版】mise がすごい進化していた</title>
+    <link href="https://tellme.tokyo/post/2026/12/28/mise-evolution/"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;mise がすごい進化していた top 5 software releases this year: 1. mise bootstrap (replace ansible, homebrew, setup scripts) 2. mise dot (replace chezmoi/stow) 3. mise x --flake (replace nix) 4. mise deps upgrade &lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://tellme.tokyo/post/2026/12/28/mise-evolution/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=485ba08503cf&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=485ba08503cf&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=485ba08503cf&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=485ba08503cf&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=485ba08503cf&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4d9c345a899a:269c07a0</id>
+    <title>【簡易版】async フックを exit code 2 で Claude に知らせる — </title>
+    <link href="https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;はじめに：止めたくないが、見逃したくもない 当社（合同会社ジョインクラス）は、記事公開・書籍の準備・開発作業の多くを Claude Code と launchd のジョブで回しています。仕組みを増やすほど困るのが「検査」の置き場所です。 ファイルを書き換えるたびにテストや...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4d9c345a899a&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4d9c345a899a&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4d9c345a899a&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4d9c345a899a&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4d9c345a899a&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:2070792e8556:f4a1e603</id>
+    <title>【簡易版】AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年</title>
+    <link href="https://zenn.dev/tenkei/articles/f38419c42e18ab"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;2026年は本当にAIの進化がすごかった。 正直、すごく疲れた。AI前提の開発はしんどい。 AIの大量のアウトプットを捌かないといけない。AI前提の短い納期を守らないといけない。 このままでは生き残っていけない…！と思ったので、色々と工夫してみた。その結果、だいぶ楽になったので、一通り紹介してみる。 いきなり身も蓋もない話なんだけど、ClaudeのMaxプランに加入した。要は、課金額を増やした。月&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/tenkei/articles/f38419c42e18ab&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=2070792e8556&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2070792e8556&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2070792e8556&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2070792e8556&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2070792e8556&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:31214c8bbebe:fdb4ffac</id>
+    <title>【簡易版】LLMベンチマーク入門（後編） ～P50・P95・P99から実運用の性能を読み解</title>
+    <link href="https://qiita.com/kooohei/items/2589c767463ec8570fdb?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;はじめに 前編「LLMベンチマーク入門（前編） ～TTFT・Latency・Throughputを図解で理解する～」では、LLMの推論性能を評価するための基本的な指標について解説しました。 今回は、ベンチマーク結果を読み解くうえで重要となる、以下の指標について解説します。...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/kooohei/items/2589c767463ec8570fdb?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=31214c8bbebe&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=31214c8bbebe&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=31214c8bbebe&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=31214c8bbebe&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=31214c8bbebe&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:f39e88db10a4:e01a55a6</id>
+    <title>【簡易版】Claude Codeのバグ修正、「同じ原因の不具合も直して」と足すだけで結果が</title>
+    <link href="https://qiita.com/itlicense/items/f51a39bc73c9944a57e4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;結論 同じ原因の不具合が2か所にあるプログラムを用意し、片方だけを伝えて、Claude Codeに直してもらいました。もう片方がどうなったかを、頼み方ごとに数えた結果です。 症状に続けて書いた文 もう片方も直した 直さずに返答で知らせた 何も触れなかった 直...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/itlicense/items/f51a39bc73c9944a57e4?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=f39e88db10a4&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f39e88db10a4&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f39e88db10a4&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f39e88db10a4&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f39e88db10a4&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:a87610b6c5ec:74db87b7</id>
+    <title>【簡易版】Failed to parse source for import analys</title>
+    <link href="https://qiita.com/J-T_ky2g/items/0c1fc214acc0d6a15d8d?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;はじめに 表題のエラーが出て画面が見えない 問題 WebStormで Chakra UIのスニペットを開いたりするたびに、自動でトランスパイルして.jsファイルが生成されていた 解決 WebStormで変更時に再コンパイルするをOFFにして、不要なjsファイ...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/J-T_ky2g/items/0c1fc214acc0d6a15d8d?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=a87610b6c5ec&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a87610b6c5ec&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a87610b6c5ec&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a87610b6c5ec&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a87610b6c5ec&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:2385ba5fdd78:19557d91</id>
+    <title>【簡易版】MuseにGISも渡してみた</title>
+    <link href="https://zenn.dev/ryonakamae/articles/muse-gis-mcp"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;みんな大好きMetaの「Muse」を使い倒していたら、「これ、GIS的なこともさせられるんじゃないかな？」とふと思いついた。 ちょうどAIにGISを操作させるためのHarnessも作っていたので、そのままMCPにすればいけるのでは？ ということで、MuseからGISを動かせるか試してみた。 過程は後述するとして、Museに依頼したのはこれだけ。 二俣川駅と、となりの希望ヶ丘駅、歩いて行ける範囲が広&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/ryonakamae/articles/muse-gis-mcp&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=2385ba5fdd78&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2385ba5fdd78&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2385ba5fdd78&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2385ba5fdd78&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2385ba5fdd78&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:6b6171a02b97:fe97ff8b</id>
+    <title>【簡易版】AWS Quick brings Flows automation, resea</title>
+    <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&amp;amp;A that Quick customers in AWS &lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=6b6171a02b97&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=6b6171a02b97&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=6b6171a02b97&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=6b6171a02b97&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=6b6171a02b97&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:a954b369719d:9fde8292</id>
+    <title>【簡易版】パスキーを保存する「YubiKey」で直面した意外な限界--対応策は？</title>
+    <link href="https://japan.zdnet.com/article/35256918/"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;パスキーを保存する「YubiKey」で直面した意外な限界--対応策は？ 印刷する メールで送る テキスト HTML 電子書籍 PDF ダウンロード テキスト 電子書籍 PDF クリップした記事をMyページから読むことができます 2026年に入り、パスキーの人気が急上昇している。それを実感したのは、つい最近のことだ。新たなパスキーを保存しようとしたところ、2026年中に保存したパスキーが多過ぎて、使&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://japan.zdnet.com/article/35256918/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=a954b369719d&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a954b369719d&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a954b369719d&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a954b369719d&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a954b369719d&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:e1b92c5e223a:102bedba</id>
+    <title>【簡易版】マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAP</title>
+    <link href="https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=e1b92c5e223a&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e1b92c5e223a&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e1b92c5e223a&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e1b92c5e223a&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e1b92c5e223a&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:2649afe55420:b8ce8a6e</id>
+    <title>【簡易版】「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 </title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/28/2000004469/"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く アプリの更新を促す表示を操作すると画面が真っ暗になり、その後、口座から数百万円がなくなった──。神戸新聞は12月19日、三井住友銀行アプリの利用者が遭った不正送金の被害を報じた。同紙によると、同様の被害は複数あり、端末はいずれもiOS 16のiPhoneだったという。 技術的な調査結果の公表がなく、この事&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.itmedia.co.jp/news/article/2612/28/2000004469/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=2649afe55420&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2649afe55420&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2649afe55420&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2649afe55420&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2649afe55420&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:7d0b8c08e157:ad7aefc1</id>
+    <title>【簡易版】あらゆるものを Go にする - Route54</title>
+    <link href="https://goccy54.hatenablog.com/entry/2026/12/28/153631"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;あらゆるものを Go にする - Route54 ※ この記事はすべて人間が書いています はじめに 自分は昔から、一般にプログラミング言語の限界と言われているような境界の外側に興味があるタイプで、 「例えば Go だから X ができない」とか、「Perl だから Y ができない」みたいな設計上・構造上の問題として語られていた壁をどうにか突破できないかと考えるのが好...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://goccy54.hatenablog.com/entry/2026/12/28/153631&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=7d0b8c08e157&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=7d0b8c08e157&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=7d0b8c08e157&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=7d0b8c08e157&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=7d0b8c08e157&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:20335c8df93f:53e03c9b</id>
+    <title>【簡易版】Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身</title>
+    <link href="https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告 AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=20335c8df93f&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=20335c8df93f&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=20335c8df93f&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=20335c8df93f&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=20335c8df93f&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4f2c9718119f:d841c3cd</id>
+    <title>【簡易版】Claude Codeの作業を新しいチャットに引き継ぐ方法：作業状況をファイルに</title>
+    <link href="https://qiita.com/gataca27/items/026af270ef8d7a194be0?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Claude Codeの作業を新しいチャットに引き継ぐ方法 はじめに Claude Code で長い作業をしていると、こんな場面がありませんか？ 席を外している間に、キャッシュの期限が切れた 5時間ごとの使用量の上限に達して、作業の途中で止まった 実装の後にテストをし...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/gataca27/items/026af270ef8d7a194be0?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4f2c9718119f&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4f2c9718119f&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4f2c9718119f&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4f2c9718119f&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4f2c9718119f&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:e0e75c600444:57be3c08</id>
+    <title>【簡易版】AIに自動テストを書かせたら「全部緑」なのに半分アウトだった話と、手抜きを防ぐプ</title>
+    <link href="https://qiita.com/koB4y4sh1/items/898ee8df047ed2466d1b?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;AIに実装とテストを任せていると、「テストが10件全部通った！よし次へ」と思いたくなる。 しかし先日、開発中の経営シミュレーションゲームでテストは全部緑なのに、4つある経営方針のうち2つで仕様を満たしていないことが分かった。 「テストが緑でも安心できない」なんて当たり前の話...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/koB4y4sh1/items/898ee8df047ed2466d1b?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=e0e75c600444&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e0e75c600444&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e0e75c600444&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e0e75c600444&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e0e75c600444&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:e08ccb722b15:2e7f9907</id>
+    <title>【簡易版】データ指向アプリケーションデザインを読んでみた！</title>
+    <link href="https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;はじめに 大学も冬休みに入り、年末は暇になりそうだなーと思っていたところ、以下の動画を見つけました。「データ指向アプリケーションデザイン」という本自体は前々から知っており、なかなかボリュームがあり内容も難しそうだったので敬遠していたのですが、今回重い腰を上げてついに読んで...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=e08ccb722b15&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e08ccb722b15&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e08ccb722b15&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e08ccb722b15&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e08ccb722b15&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:ab0ab695201d:6b71a3fd</id>
+    <title>【簡易版】実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改</title>
+    <link href="https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;ことの発端 自分の家の周りを、3Dで再現して、徘徊してみたかった 今年の冬休みの題材を探していた そんなとき、 @7mpy さんが素晴らしいオープンワールドのひな型を公開してくださっていた（これが一番大きい） （最近はAIコーディングがすごすぎて、自分の投稿の存在意義...&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&amp;amp;utm_medium=feed&amp;amp;utm_source=popular_items&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=ab0ab695201d&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ab0ab695201d&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ab0ab695201d&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ab0ab695201d&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ab0ab695201d&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:1091af51b72a:31269dee</id>
+    <title>【簡易版】LLMを使って自分専用の推薦システムを作る</title>
+    <link href="https://zenn.dev/catatsuy/articles/ae2dcf867e7404"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;自分がやっているPodcast「八百万のOSS」で、rss-curatorという自作OSSについて話しました。実装や運用についてはこちらで詳しく解説しています。 rss-curatorは、技術ブログのRSSを購読し、新着記事をLLMで評価して、自分が読む価値があると判定された記事だけをSlackに通知する仕組みです。 元々自分は海外の技術ブログをRSSで購読していたのですが、英語の記事を読んだ後で&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/catatsuy/articles/ae2dcf867e7404&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=1091af51b72a&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1091af51b72a&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1091af51b72a&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1091af51b72a&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=1091af51b72a&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:403d10e4c405:1efd47de</id>
+    <title>【簡易版】Q&amp;A の回答だけでは足りなくなったら: AWS Quick でチャットエージェ</title>
+    <link href="https://aws.amazon.com/jp/blogs/news/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;本記事は 2026 年 12 月 15 日に公開された「 When answering isn’t enough: Moving from Q&amp;amp;A to chat agents in AWS Quick 」を翻訳したものです。 製品に AI を組み込むチームの多くは、まずナレッジベースにつないだ質問入力欄 (Q&amp;amp;A ボックス) から開始します。「返金ポリシーは?」と質問すると、ドキュメントをもとに&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.amazon.com/jp/blogs/news/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=403d10e4c405&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=403d10e4c405&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=403d10e4c405&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=403d10e4c405&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=403d10e4c405&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:951f9b9e9557:b8c5756c</id>
+    <title>【簡易版】AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイ</title>
+    <link href="https://gigazine.net/news/20261227-sculta/"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン 「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlend&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gigazine.net/news/20261227-sculta/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=951f9b9e9557&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=951f9b9e9557&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=951f9b9e9557&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=951f9b9e9557&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=951f9b9e9557&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4b28d80a36f4:15a59217</id>
+    <title>【データベース】新卒が分散DB選びの負荷試験を解説</title>
+    <link href="https://developers.cyberagent.co.jp/blog/archives/67628/"/>
+    <updated>2026-12-28T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/4b28d80a36f4.png&quot; alt=&quot;主キーの決め方&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;アプリボットの新卒エンジニアが、書き込みの多いゲームサーバー向けのDB選びで、約4か月かけて分散DBなどを比較した経験を公開した。試験の設計から意思決定まで関わったが、DBごとの結果は載せていない。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;分散DBはデータを複数の機械に分けて置く。連番の主キーは書き込みが1か所に集中しやすい。ユーザーIDはランダムにし、主キーの先頭に置くと、負荷を散らしつつ同じ人のデータをまとめられる。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;DBの選定や表の設計をする人に役立つ。主キーの決め方や、遅さの原因を切り分ける見方が学べる。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://developers.cyberagent.co.jp/blog/archives/67628/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4b28d80a36f4&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4b28d80a36f4&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4b28d80a36f4&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4b28d80a36f4&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4b28d80a36f4&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:a27c546af591:6ea26f03</id>
+    <title>【DB】エアークローゼットがAI開発向けにTiDB採用</title>
+    <link href="https://zenn.dev/aircloset/articles/4456f7ea0a979e"/>
+    <updated>2026-12-27T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/a27c546af591.png&quot; alt=&quot;確認環境向けDBの比較&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;エアークローゼットのCTOが、通販サービスをAI前提の環境で作り直すにあたり、データベースにTiDBを選んだ理由を公開した。変更提案（PR）ごとに確認環境を立て、専用DBは中央値29秒で使える。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;AIで実装が速くなると確認が詰まる。そこで、使わない間は無料枠内で0円、本番と同じ形ですぐ複製できることを重視した。複製元は、毎朝匿名化した本番データ。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;AI開発で確認環境が足りないチームに、DB選びの基準が参考になる。Aurora Serverlessとの比較もある。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/aircloset/articles/4456f7ea0a979e&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=a27c546af591&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a27c546af591&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a27c546af591&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a27c546af591&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=a27c546af591&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:ea7fab0f519b:f6f41133</id>
+    <title>【AWS】モンストがDBを自社設備からAuroraへ移行</title>
+    <link href="https://zenn.dev/mixi/articles/3f3206091ff47f"/>
+    <updated>2026-12-27T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;ゲーム「モンスト」が、自社設備のMariaDBをAWSのデータベースAuroraへ4回に分けて移行した経緯を公開した。対象は79組。本番では接続切れなどの問題も起きたが、移行が原因のデータ消失や破損は確認されなかった。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;データの移送と照合にはAWSの移行サービスDMSを使い、元に戻す手段も用意した。停止時間を短くするため、メンテナンス前から少しずつデータを流した。予備の確認手段も整えた。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;データベース移行を控える人に、照合・切り戻し・停止時間短縮の考え方と、実際のつまずきが参考になる。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/mixi/articles/3f3206091ff47f&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=ea7fab0f519b&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ea7fab0f519b&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ea7fab0f519b&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ea7fab0f519b&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ea7fab0f519b&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:3fa0d5242a76:859a4e62</id>
+    <title>【AWS】AIでAurora DSQLに移行する実装例を公開</title>
+    <link href="https://aws.amazon.com/jp/blogs/news/accelerate-database-migration-to-amazon-aurora-dsql-with-kiro-and-amazon-bedrock-agentcore/"/>
+    <updated>2026-12-26T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/3fa0d5242a76.png&quot; alt=&quot;データが移る道筋&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;AWSが、PostgreSQLなどのデータベースをAurora DSQLへ移す作業をAIで自動化する実装例を日本語で紹介した。自然な言葉で指示して、互換性の確認、表の定義の変換と適用、データ移行の管理を行う。原文は2026年4月公開。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;Aurora DSQLは、サーバー管理が不要な分散型のSQLデータベース。原文の執筆時点では移行サービスAWS DMSが直接の移行先にできないため、ファイル置き場S3を経由し、小さな処理を動かすLambdaで書き込む。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;DSQLを検討する現場では、移行の手順と互換性の課題をつかむ材料になる。紹介例はPostgreSQLとMySQLが対象で、Spannerではない。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aws.amazon.com/jp/blogs/news/accelerate-database-migration-to-amazon-aurora-dsql-with-kiro-and-amazon-bedrock-agentcore/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=3fa0d5242a76&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=3fa0d5242a76&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=3fa0d5242a76&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=3fa0d5242a76&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=3fa0d5242a76&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:e2bea0ece511:88a93a34</id>
+    <title>【開発】MyVisionが公開前の待ち時間を大幅短縮</title>
+    <link href="https://zenn.dev/my_vision/articles/2026-ci-improvement"/>
+    <updated>2026-12-26T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/e2bea0ece511.png&quot; alt=&quot;検証反映と通しテストの時間&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;MyVisionの開発チームがテストと公開の自動化（CI/CD）を改善し、CIは4割、デプロイは6割速くなった。検証環境への反映と画面操作の通しテストは、合計約30分から11分になった。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;テストが約1.9倍に増えても実行時間は4割短くなった。待ち時間の削減や処理の並列化、コードの書き方を点検する道具の切り替えなどを重ねた。計算機の性能を上げるだけでは費用に見合わなくなっていた。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;自動テストや公開の待ち時間に困っているチームが、手を付ける場所を考える参考になる。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/my_vision/articles/2026-ci-improvement&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=e2bea0ece511&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e2bea0ece511&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e2bea0ece511&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e2bea0ece511&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e2bea0ece511&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+</feed>

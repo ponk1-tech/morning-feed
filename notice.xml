@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Daily Digest｜お知らせ</title>
+  <id>urn:personal-news:feed:notice</id>
+  <updated>2027-01-02T06:02:42+09:00</updated>
+  <entry>
+    <id>urn:personal-news:fail-2027-01-02:24533e63</id>
+    <title>【お知らせ】今朝の要約は簡易版です</title>
+    <link href="http://mac-mini:8765/"/>
+    <updated>2027-01-02T06:02:42+09:00</updated>
+    <content type="html">&lt;p&gt;理由：Claude がエラーを返しました：Claude Code can&amp;#x27;t use your Claude subscription, usually because your plan has ended or a payment is past due · Pay or renew at https://claude.ai/settings/billing (if you just paid, t&lt;/p&gt;&lt;p&gt;見出しと元の要約だけを載せています。&lt;/p&gt;</content>
+  </entry>
+</feed>

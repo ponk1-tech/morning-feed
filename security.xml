@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Daily Digest｜セキュリティ</title>
+  <id>urn:personal-news:feed:security</id>
+  <updated>2027-01-02T06:02:42+09:00</updated>
+  <entry>
+    <id>urn:personal-news:639d5646de2a:69ac4c84</id>
+    <title>【要対応】【簡易版】New iOS exploit kit &quot;d0wnp0ur&quot; targets i</title>
+    <link href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;⚠ やること&lt;/b&gt;：iOS端末のブラウザやアプリを最新バージョンに更新し、不審なウェブサイトへのアクセスを避ける&lt;br&gt;確認：設定 → 一般 → ソフトウェアアップデート&lt;/p&gt;&lt;p&gt;A new iOS 27 exploit kit named &amp;quot;d0wnp0ur&amp;quot; is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=639d5646de2a&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=639d5646de2a&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=639d5646de2a&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=639d5646de2a&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=639d5646de2a&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:c925fe82a2ab:c991e7fb</id>
+    <title>【簡易版】GitHub Rushes to Fix Flaw That Could Com</title>
+    <link href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"/>
+    <updated>2027-01-02T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. &amp;quot;Last night we became awa&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=c925fe82a2ab&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=c925fe82a2ab&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=c925fe82a2ab&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=c925fe82a2ab&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=c925fe82a2ab&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:d5dcffe004b1:893ad4d9</id>
+    <title>【簡易版】NSA, CISA Urge Immediate Action on 3 Cry</title>
+    <link href="https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures &lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=d5dcffe004b1&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=d5dcffe004b1&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=d5dcffe004b1&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=d5dcffe004b1&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=d5dcffe004b1&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:22494c23da08:943c810e</id>
+    <title>【簡易版】NSA confirms weaknesses in ECC, DSA, and</title>
+    <link href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"/>
+    <updated>2027-01-01T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, soft&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=22494c23da08&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=22494c23da08&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=22494c23da08&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=22494c23da08&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=22494c23da08&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4370c708615b:1e6e9078</id>
+    <title>【簡易版】A Defensive Framework to Mitigate Agenti</title>
+    <link href="https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sca&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4370c708615b&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4370c708615b&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4370c708615b&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4370c708615b&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4370c708615b&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:248e80a20b90:a8800057</id>
+    <title>【簡易版】Google Confirms Hackers Stole Gemini 4 A</title>
+    <link href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"/>
+    <updated>2026-12-31T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber &lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=248e80a20b90&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=248e80a20b90&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=248e80a20b90&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=248e80a20b90&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=248e80a20b90&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:aa26a47e86b0:f079c8f6</id>
+    <title>【簡易版】Hidden Claude Code data collector used o</title>
+    <link href="https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=aa26a47e86b0&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=aa26a47e86b0&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=aa26a47e86b0&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=aa26a47e86b0&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=aa26a47e86b0&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:3cefd144deb0:c9c2f00c</id>
+    <title>【簡易版】Google confirms hackers stole Gemini 4 A</title>
+    <link href="https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"/>
+    <updated>2026-12-30T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=3cefd144deb0&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=3cefd144deb0&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=3cefd144deb0&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=3cefd144deb0&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=3cefd144deb0&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:9f189192657b:e2a40266</id>
+    <title>【簡易版】Mistral AI discloses breach, asks users </title>
+    <link href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"/>
+    <updated>2026-12-29T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=9f189192657b&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9f189192657b&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9f189192657b&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9f189192657b&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9f189192657b&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4673f39c7ec8:eb370bbf</id>
+    <title>【セキュリティ】AppleがAirDropの重大な欠陥を修正</title>
+    <link href="https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html"/>
+    <updated>2026-12-28T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/4673f39c7ec8.png&quot; alt=&quot;検証された攻撃の流れ&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;AppleがmacOSとiOS/iPadOSの27.3.1で直した欠陥について詳細が公開された。企業Califは、AirDropを入り口に、操作なしで端末の中枢まで乗っ取れる攻撃を検証した。深刻度は10点中8.1の「高」。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;通信相手の身元を確かめる証明書の処理に不具合があった。連絡先に登録された攻撃者が近くから悪用でき、他の欠陥と組み合わせる。Califは、27.3.1でも通用する別の欠陥をAppleに報告中だという。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;MacやiPhoneの利用者は全端末を27.3.1以上に更新したい。AirDropを「受信しない」にする対策も示されている。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://applech2.com/archives/20261227-apple-fixed-boringssl-that-enable-zero-click-airdrop-attacks.html&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4673f39c7ec8&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4673f39c7ec8&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4673f39c7ec8&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4673f39c7ec8&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4673f39c7ec8&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:233060c30e07:7c3b0c80</id>
+    <title>【セキュリティ】AIのDB接続、読取専用でも危険</title>
+    <link href="https://zenn.dev/datahashi/articles/1bbe3af5961383"/>
+    <updated>2026-12-28T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;AIツールをデータベースにつなぐ際、読み取り専用の権限だけでは不十分だとする解説がZennに公開された。高額な課金、本番への負荷、他の顧客や個人の情報の露出、認証情報の拡散という4つの危険を挙げる。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;読み取り専用なら削除や更新は防げるが、重い検索は止められない。例えばBigQueryの従量課金では、10TBを1回読むと約60ドルかかる。対策は実行時間や読み取り量の上限、公開する表の限定など。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;AIや分析ツールにデータを読ませる仕組みを作る人に関係する。権限に加え、上限や公開範囲の設計が必要になる。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/datahashi/articles/1bbe3af5961383&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=233060c30e07&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=233060c30e07&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=233060c30e07&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=233060c30e07&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=233060c30e07&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:2c1657965c7f:888b53be</id>
+    <title>【セキュリティ】パスキー対応サイトでも油断は禁物</title>
+    <link href="https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf"/>
+    <updated>2026-12-28T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/2c1657965c7f.png&quot; alt=&quot;パスキーの2種類&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;Zennの筆者が、サーバー処理のない67行のHTMLだけで、利用者には普通のパスキーに見える登録と認証の画面を作って公開した。導入をうたうサイトが正しく実装しているとは限らないと注意を促している。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;パスキーはパスワードに代わる鍵を使うログイン方式。FIDOアライアンスは普通名詞だと説明していて、各社の説明には食い違いがある。複数端末で共有する型と、1台から出ない型がある。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;利用者にも実装する技術者にも関係する。方式自体が危険という話ではなく、サーバー側の確認が欠かせないという指摘。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=2c1657965c7f&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2c1657965c7f&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2c1657965c7f&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2c1657965c7f&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=2c1657965c7f&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:7e30ac4b564d:a193004a</id>
+    <title>【GitHub】Anthropicの認証情報の混入を阻止</title>
+    <link href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"/>
+    <updated>2026-12-28T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;GitHubは、コードに紛れた秘密情報を見つける機能の対象に、AnthropicのOAuthトークンとクライアントシークレット、BasetenのAPIキーなどを追加した。Anthropicの2種類は標準で送信を止める。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;OAuthトークンなどは、本人の代わりにサービスを使える合鍵のようなもの。「プッシュ保護」が有効なら、こうした情報を含むコミットはGitHubへ送る段階でブロックされる。公開リポジトリでは無料。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;Anthropicのサービスを使う開発者は、認証情報を誤ってGitHubに載せる事故を防ぎやすくなる。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=7e30ac4b564d&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=7e30ac4b564d&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=7e30ac4b564d&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=7e30ac4b564d&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=7e30ac4b564d&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:f4c6395a90cd:0d11a32c</id>
+    <title>【セキュリティ】セカスト通販でカード情報など5.4万件漏えい</title>
+    <link href="https://www.itmedia.co.jp/news/article/2612/25/2000004406/"/>
+    <updated>2026-12-27T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;セカンドリテイリングは12月25日、中古品店「セカンドストリート」の公式サイトが不正アクセスを受け、カード情報と個人情報5万4059件が漏れたと発表した。番号全桁や有効期限、セキュリティコードも含まれる。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;注文時に入力したカード情報などが、システムの動作記録（ログ）に6カ月間残る仕組みになっていた。対象は今のところ、2026年6月22日から12月21日朝に通販で入力した人。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;期間中に同サイトでカードを使った人は、連絡メールと利用明細の確認を。開発者には、ログに機密情報を残さない教訓になる。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.itmedia.co.jp/news/article/2612/25/2000004406/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=f4c6395a90cd&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f4c6395a90cd&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f4c6395a90cd&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f4c6395a90cd&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=f4c6395a90cd&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:582c13e72173:c26336df</id>
+    <title>【iPhone】三井住友銀行アプリがiOS 18未満を対象外に</title>
+    <link href="https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover"/>
+    <updated>2026-12-27T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;三井住友銀行は2026年12月21日、アプリの対応をiOS 15.2以上から18以上に変えると発表し、23日に実施した。端末乗っ取りによる不正出金を抑える目的。解説記事は、古いiOSを狙う攻撃ツール「Coruna」を取り上げている。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;Corunaは複数の弱点を組み合わせてiPhoneに侵入し、情報を盗む。弱点のある端末では、悪意あるウェブ内容を表示しただけで感染しうる。顔認証でのログインが正しくても、送金が本人の意思とは限らない。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;iPhoneで銀行や決済を使う人は、iOSを最新に保ちたい。なお、今回の被害の感染経路は確定していない。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=582c13e72173&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=582c13e72173&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=582c13e72173&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=582c13e72173&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=582c13e72173&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:ae09608f5ff7:1b645822</id>
+    <title>【セキュリティ】北朝鮮系集団が日本の端末に新型ウイルス</title>
+    <link href="https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"/>
+    <updated>2026-12-27T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;北朝鮮系の攻撃集団Lazarusが、遠隔操作ウイルス「BLINDINGCAN」の新世代版を使い、2026年11月に日本の端末を狙ったことが分かった。調査会社Gen Digitalが分析を公開した。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;指示の体系は旧版のまま、中身は一から書き直され、通信の暗号化も変わった。これまでは求人を装うメールで配られてきたが、今回の侵入経路は不明。題名ではChromeとEdgeのパスワードを解読する道具にも触れている。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;ブラウザにパスワードを保存している人は関心を持ちたい。求人を装う添付書類には注意。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=ae09608f5ff7&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ae09608f5ff7&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ae09608f5ff7&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ae09608f5ff7&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=ae09608f5ff7&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:e0673355fb32:fbde1d0e</id>
+    <title>【セキュリティ】DB管理ツールAdminerに重大な欠陥</title>
+    <link href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"/>
+    <updated>2026-12-27T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/e0673355fb32.png&quot; alt=&quot;攻撃の流れ&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;データベース管理ツールAdminerが6.3.4を公開し、アカウントのない訪問者がログイン画面からサーバー上でプログラムを実行できる欠陥を直した。開発者の評価は10点中9.8。報道時点で実被害の公表はない。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;ログイン確認より先に、訪問者が指定したDBへ接続する作りだった。そのため強いパスワードでは防げない。PostgreSQL接続の処理で入力の検査が漏れ、ファイルを実行させられる。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;Docker公式版の利用者は要注意。報道時点の最新版タグは欠陥のある6.3.2のままで、通常の更新では直らない。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html&quot;&gt;詳しくは元の記事（英語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=e0673355fb32&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e0673355fb32&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e0673355fb32&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e0673355fb32&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e0673355fb32&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:9a82d80f74f3:7fa8a6f9</id>
+    <title>【iPhone】古いiOSは広告表示だけで感染の恐れ</title>
+    <link href="https://k-tai.watch.impress.co.jp/docs/news/2167704.html"/>
+    <updated>2026-12-26T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/9a82d80f74f3.png&quot; alt=&quot;広告から感染する流れ&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;古いiOSのiPhoneが、広告を表示しただけで不正プログラムに感染する手口を、Googleや複数のセキュリティ企業が2026年に報告した。ワールドカップを題材にしたInstagram広告で、閲覧中に感染した事例もある。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;Webページを表示する部品WebKitなどの欠陥を入り口に、複数の欠陥をつないで保護を破る。WebKitはSafari以外のアプリでも使われる。広告は機種やOSで配信先を絞れるため、攻撃が効く端末を狙いやすい。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;古いiOSを使い続ける人が対象。ブラウザを開かなくても危険があるため、自分のiOSのバージョンを確認したい。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://k-tai.watch.impress.co.jp/docs/news/2167704.html&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=9a82d80f74f3&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9a82d80f74f3&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9a82d80f74f3&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9a82d80f74f3&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=9a82d80f74f3&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:62c614a92fba:c7720626</id>
+    <title>【Node.js】JSON.parseにメモリ破損の脆弱性</title>
+    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#20"/>
+    <updated>2026-12-26T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;JPCERT/CCが、Node.jsに含まれるV8のJSON.parse()にメモリ破損の脆弱性（CVE-2026-143945）があるとして注意を呼びかけた。渡された本文には、影響するバージョンや修正方法の詳細は含まれていない。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;V8はNode.jsの中でJavaScriptを実行するエンジン。JSON.parse()は文字列をデータに変換する基本機能。メモリ破損は、プログラムが扱う記憶領域が不正に書き換わる不具合を指す。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;Node.jsやNext.jsでサーバーを動かす人は確認したい。対象バージョンと対処は注意喚起の原文で。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.jpcert.or.jp/wr/2026/wr261223.html#20&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=62c614a92fba&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=62c614a92fba&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=62c614a92fba&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=62c614a92fba&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=62c614a92fba&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:4c1af5bf1507:34887ad7</id>
+    <title>【セキュリティ】開発者がプラグイン更新をAI審査に</title>
+    <link href="https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html"/>
+    <updated>2026-12-26T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://raw.githubusercontent.com/ponk1-tech/morning-feed/main/img/4c1af5bf1507.png&quot; alt=&quot;安全に更新する流れ&quot; width=&quot;720&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;開発者のSongmu氏が、エディタvimやシェルzshの追加機能の更新方法を変えた。手元で直接更新するのをやめ、更新の提案を自動で受け取り、AIが差分を確認してから手元に反映する仕組みを公開した。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;部品の配布元を改ざんして利用者を狙う「サプライチェーン攻撃」への対策。版はNix Flakesという管理の仕組みで固定し、GitHubの自動更新機能Dependabotが変更を知らせ、GitHub Actions上でAIが確認する。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;開発ツールの追加機能を自動更新している人に関係する。更新前に差分を確かめる方法の実例になる。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://songmu.jp/riji/entry/2026-12-25-local-dev-updates-with-dependabot.html&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=4c1af5bf1507&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4c1af5bf1507&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4c1af5bf1507&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4c1af5bf1507&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=4c1af5bf1507&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:e96e480bee1c:2534fda0</id>
+    <title>【セキュリティ】楽天ウォレットが認証アプリ廃止へ</title>
+    <link href="https://www.rakuten-wallet.co.jp/news/2026/122404/"/>
+    <updated>2026-12-26T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;楽天ウォレットは、Google Authenticatorでのログインを2026年12月28日11時59分に終了する予定。以後は設定がリセットされて一時的にログインが制限され、新アプリで電話番号認証とパスキー設定を終えると解除される。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;暗号資産取引の安全をめぐる環境が急に変わったためとして、パスキー認証へ完全移行する。パスキーは、合言葉を入力せず端末の生体認証などでログインする方式。資産はアカウントに残り、消えない。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;楽天ウォレットでこの認証アプリを使っている人は、新アプリへの移行が必要になる。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.rakuten-wallet.co.jp/news/2026/122404/&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=e96e480bee1c&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e96e480bee1c&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e96e480bee1c&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e96e480bee1c&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=e96e480bee1c&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>urn:personal-news:61ece217fa7a:d19edd32</id>
+    <title>【セキュリティ】Appleの複数製品に脆弱性</title>
+    <link href="https://www.jpcert.or.jp/wr/2026/wr261223.html#15"/>
+    <updated>2026-12-26T06:30:00+09:00</updated>
+    <content type="html">&lt;p&gt;&lt;b&gt;何が起きた&lt;/b&gt;&lt;br&gt;JPCERT/CCが2026年12月23日号の週次報告で、複数のApple製品に脆弱性があることを取り上げた。渡された本文には、対象の製品やバージョン、悪用の有無などの詳しい内容は含まれていない。&lt;/p&gt;&lt;p&gt;&lt;b&gt;背景・仕組み&lt;/b&gt;&lt;br&gt;脆弱性は、攻撃に悪用されるおそれがあるソフトの欠陥。JPCERT/CCは国内のセキュリティ情報をまとめて知らせる組織。&lt;/p&gt;&lt;p&gt;&lt;b&gt;何が変わる&lt;/b&gt;&lt;br&gt;Mac mini、MacBook Air、iPhoneを使う人に関係する可能性がある。対象と更新の有無は元の情報で確認を。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.jpcert.or.jp/wr/2026/wr261223.html#15&quot;&gt;詳しくは元の記事（日本語）へ&lt;/a&gt;&lt;/p&gt;&lt;p&gt;評価する：&lt;a href=&quot;http://mac-mini:8765/fb?id=61ece217fa7a&amp;amp;s=1&quot;&gt;1&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=61ece217fa7a&amp;amp;s=2&quot;&gt;2&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=61ece217fa7a&amp;amp;s=3&quot;&gt;3&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=61ece217fa7a&amp;amp;s=4&quot;&gt;4&lt;/a&gt;　&lt;a href=&quot;http://mac-mini:8765/fb?id=61ece217fa7a&amp;amp;s=5&quot;&gt;5&lt;/a&gt;　（1＝不要・5＝とてもいい。押すとコメントも書けます。自宅の Tailscale が必要）&lt;/p&gt;</content>
+  </entry>
+</feed>
